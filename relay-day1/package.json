@@ -1,0 +1,20 @@
+{
+  "name": "relay",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @relay/game-engine",
+    "typecheck": "npm run typecheck -w @relay/game-engine",
+    "test": "npm run test -w @relay/game-engine",
+    "test:coverage": "npm run test:coverage -w @relay/game-engine"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0",
+    "@vitest/coverage-v8": "^3.2.0"
+  }
+}
